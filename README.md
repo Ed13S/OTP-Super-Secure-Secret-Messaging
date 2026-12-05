@@ -1,12 +1,19 @@
-Method of use:
+# OTP Super Secure Secret Messaging
 
-1. Generate OTP(One Time Pad) by typing "1" then enter/return.
-2. Type "2" and put in otp0.txt (if you open it will be mumble jumble of numbers), then choose a name for test file e.g. 'test', then type your message. Now the number list has a message, send the file to someone with this project.
-3. To decrypt type "3" and then enter. Type otp0.txt or the name of the otp(depending on how many were generated, then the name of the test file e.g "test" and the message should now appear.
-4. Type "4" and enter to delete history.
-[![Run on Repl.it](https://repl.it/badge/github/huangsam/ultimate-python)](https://replit.com/@Eddie13S/OTP-SECRET-MESSAGES)
-[![Run on pythonanywhere.com](https://www.pythonanywhere.com/static/anywhere/images/PA-logo-snake-only.svg)(https://www.pythonanywhere.com/user/ED13S/shares/7d044ffb09fe4083871f85da0ac08584/)
+A small program that makes a **one-time pad (OTP)**, a file of random numbers, and hides a message in it. The longer the pad, the stronger the encryption. Good for secret messages, shared devices, or keeping passwords.
 
-<p align="center"> <img src="https://komarev.com/ghpvc/?username=GITHUB-USERNAME&label=Profile%20views&color=C9FFC9&style=plastic&label=Repository+views" alt="GITHUB-USERNAME" /> </p>
+**Try it online (no install):**
+- [Run on Replit](https://replit.com/@Eddie13S/OTP-SECRET-MESSAGES)
+- [Run on PythonAnywhere](https://www.pythonanywhere.com/user/ED13S/shares/7d044ffb09fe4083871f85da0ac08584/)
+- Prefer a web app? Use [OTP Station](https://message-encryptor-yvo6.onrender.com/) ([source](https://github.com/Ed13S/Message-Encryptor)).
 
-![](https://komarev.com/ghpvc/?Ed13S&label=Repository+views)
+## How to use it
+1. Type **1** and press Enter to generate an OTP.
+2. Type **2**, give the pad file (for example `otp0.txt`, a long list of numbers), choose a name for your message file (for example `test`), then type your message. Send the message file to the person you are writing to.
+3. To read a message, type **3**, enter the pad name (`otp0.txt` or whichever you made), then the message file name (`test`). The message appears.
+4. Type **4** to delete your history.
+
+Never reuse a pad, and send the pad to the other person by a safe route.
+
+## Licence
+This project is distributed under the Code Project Open License 1.02. See [CPOL-1.02.pdf](CPOL-1.02.pdf) and [Licensing.fs](Licensing.fs).
