@@ -25,14 +25,11 @@ Everything below runs in your browser with nothing to install. My main site is <
 | [MakeSpec](https://ed13s.github.io/MakeSpec/) | Turn a project idea into a build plan, 3D model, circuit and code |
 | [WireFrame](https://ed13s.github.io/WireFrame/) | Circuit editor with a breadboard view and simulator |
 | [ONYX](https://ed13s.github.io/ONYX/) | Study vault with notes, equations, mind maps and an AI tutor |
-| [Monash Prep Course](https://ed13s.github.io/Course/) | Free maths and physics course for first-year engineering and CS |
-| [Study Guide](https://ed13s.github.io/WB/) | Interactive Systems Engineering and Physics 3&4 revision (needs the access phrase) |
 | [CAS-OS](https://ed13s.github.io/cas-os/) | TI-Nspire-style calculator in the browser |
 | [Parts Generator](https://ed13s.github.io/Parts-Generator/) | Make Fritzing and KiCad parts from a description |
 | [Part Doctor](https://ed13s.github.io/doc/) | Check and repair Fritzing parts |
 | [Enclosure Generator](https://ed13s.github.io/Enclosure-Generator/) | AI-made 3D-printable cases |
 | [Exam Timer](https://ed13s.github.io/Exam-Timer/) | Reading and writing time countdown |
-| [Temp Mail](https://ed13s.github.io/tempmail/) | Disposable email inbox |
 <!-- more-tools:end -->
 
 ## Licence
